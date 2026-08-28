@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rohan Sudheer — Portfolio
 
-## Getting Started
+Personal portfolio site built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All resume-derived content lives in `src/lib/data/` as plain typed arrays — edit these directly, no component changes needed:
 
-## Learn More
+- `projects.ts` — the 9 project cards (order = display order; `featured: true` shows the "Featured" badge)
+- `skills.ts` — skill category pills
+- `experience.ts` — Positions of Responsibility
+- `education.ts` — schools/degrees
+- `certifications.ts` — certification badges
 
-To learn more about Next.js, take a look at the following resources:
+Site-wide name/tagline/social links/nav items are in `src/lib/constants.ts`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Each project currently links to `https://github.com/Rohan-sudheer` and a `#` placeholder demo link — replace `links.github` / `links.demo` per project in `src/lib/data/projects.ts` with real repo/live URLs whenever you have them.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact form setup (required for the enquiry form to send real email)
 
-## Deploy on Vercel
+The contact form uses [EmailJS](https://www.emailjs.com) — free, client-side, no backend server needed. It won't send real email until you complete this setup:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Sign up at [emailjs.com](https://www.emailjs.com) (free tier: 200 emails/month).
+2. **Add an Email Service**: Dashboard → Email Services → Add New Service → choose Gmail → connect `rohansudheer05@gmail.com`. Copy the generated **Service ID**.
+3. **Create an Email Template**: Dashboard → Email Templates → Create New Template. Add these variables to the template body: `{{from_name}}`, `{{from_email}}`, `{{project_type}}`, `{{message}}`. Set the template's "To email" field to `rohansudheer05@gmail.com` directly in the dashboard (not passed from the client). Copy the **Template ID**.
+4. **Get your Public Key**: Dashboard → Account → General → API Keys.
+5. Copy `.env.example` to `.env.local` and paste in the three values:
+   ```bash
+   cp .env.example .env.local
+   ```
+6. Restart `npm run dev`.
+7. (Recommended) In the EmailJS dashboard, restrict the Public Key's allowed origins to `localhost:3000` and your production domain once deployed, since the key will be visible in your public site's source.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Until this is configured, submitting the form will show a clear inline error — that's expected, not a bug.
+
+## Swapping the downloadable resume
+
+`public/resume.pdf` is served by the "Resume" button in the hero section. Replace that single file to update it.
+
+## Build
+
+```bash
+npm run build && npm run start
+```
+
+## Deploy
+
+Deploy-ready for [Vercel](https://vercel.com/new) — just remember to add the three `NEXT_PUBLIC_EMAILJS_*` environment variables in the Vercel project settings too.
