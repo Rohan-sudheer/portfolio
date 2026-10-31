@@ -12,6 +12,7 @@ export interface Project {
   techStack: string[];
   links: ProjectLinks;
   featured: boolean;
+  image?: string;
 }
 
 export interface SkillCategory {

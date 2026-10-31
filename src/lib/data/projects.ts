@@ -4,6 +4,19 @@ import { SOCIAL_LINKS } from "@/lib/constants";
 // TODO: replace `demo`/`github` placeholders with each project's real repo/live URL.
 export const projects: Project[] = [
   {
+    id: "twin-hull-bathymetry-asv",
+    title: "Twin-Hull Bathymetry ASV",
+    tagline: "An autonomous surface vessel that maps the floor with fore and aft sonar",
+    shortDescription:
+      "Twin-hull autonomous surface vehicle that fuses sonar depth, GPS, and heading into geotagged soundings. Built for BCSE425L Robotic Perception.",
+    fullDescription:
+      "Designed a twin-hull autonomous surface vehicle for bathymetric mapping as part of the BCSE425L Robotic Perception course. Fore and aft sonar cones range to the floor beneath the vessel, and each depth reading is combined with GPS position and heading to produce geotagged soundings. Modeled the vessel's operating scene, with dimensions estimated from photos of the prototype.",
+    techStack: ["Sonar", "GPS", "Sensor Fusion", "Robotic Perception", "Autonomous Surface Vehicle"],
+    links: {},
+    featured: true,
+    image: "/projects/twin-hull-bathymetry-asv.webp",
+  },
+  {
     id: "audu-ai",
     title: "AuduAI — AI Meeting Assistant",
     tagline: "A multi-agent RAG pipeline that turns raw audio into verified meeting intelligence",

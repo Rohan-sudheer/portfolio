@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ExternalLink, X } from "lucide-react";
 import { GithubIcon } from "@/components/icons/BrandIcons";
@@ -40,6 +41,18 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             >
               <X size={16} />
             </button>
+
+            {project.image && (
+              <div className="relative mb-6 aspect-[3/2] overflow-hidden rounded-2xl">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  sizes="(min-width: 672px) 672px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+            )}
 
             {project.featured && (
               <span className="inline-block mb-4 text-xs font-medium tracking-[0.15em] uppercase text-accent-400">

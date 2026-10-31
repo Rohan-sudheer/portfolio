@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -30,6 +31,17 @@ export default function Projects() {
                   className="p-6 sm:p-7 h-full flex flex-col cursor-pointer group"
                   onClick={() => setSelected(project)}
                 >
+                  {project.image && (
+                    <div className="relative -mx-6 -mt-6 sm:-mx-7 sm:-mt-7 mb-5 aspect-[3/2] overflow-hidden rounded-t-[inherit]">
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                        className="object-cover"
+                      />
+                    </div>
+                  )}
                   <div className="flex items-start justify-between gap-3">
                     {project.featured && (
                       <span className="text-[11px] font-medium tracking-[0.15em] uppercase text-accent-400">
