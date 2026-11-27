@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "twin-hull-bathymetry-asv",
+    "title": "Twin-Hull Bathymetry ASV",
+    "category": "robotics",
+    "year": "",
+    "role": "",
+    "summary": "Twin-hull autonomous surface vehicle that fuses sonar depth, GPS, and heading into geotagged soundings. Built for BCSE425L Robotic Perception.",
+    "description": "An autonomous surface vessel that maps the floor with fore and aft sonar.\n\nDesigned a twin-hull autonomous surface vehicle for bathymetric mapping as part of the BCSE425L Robotic Perception course. Fore and aft sonar cones range to the floor beneath the vessel, and each depth reading is combined with GPS position and heading to produce geotagged soundings.\n\nModeled the vessel's operating scene, with dimensions estimated from photos of the prototype.",
+    "highlights": [],
+    "tech": [
+      "Sonar",
+      "GPS",
+      "Sensor Fusion",
+      "Robotic Perception",
+      "Autonomous Surface Vehicle"
+    ],
+    "image": "twin-hull-bathymetry-asv.webp",
+    "github": "",
+    "demo": "",
+    "order": 1
+  },
+  {
+    "slug": "audu-ai",
+    "title": "AuduAI — AI Meeting Assistant",
+    "category": "ai",
+    "year": "",
+    "role": "",
+    "summary": "Full-stack AI meeting assistant with speaker-diarized transcripts, a Drafter → Critic → Finalizer multi-agent LLM pipeline, and a citation-grounded RAG chatbot.",
+    "description": "A multi-agent RAG pipeline that turns raw audio into verified meeting intelligence.\n\nBuilt a full-stack AI meeting assistant that converts raw audio into speaker-diarized transcripts, structured summaries, action items, and topic segments, and lets users query the meeting in natural language. Engineered a multi-agent LLM pipeline (Drafter → Critic → Finalizer with GPT-4o-mini) that iteratively drafts, critiques, and refines meeting summaries against the transcript, surfacing an \"AI-verified\" accuracy badge in the UI.\n\nDesigned \"Ask Your Meeting,\" a RAG chatbot using OpenAI text-embedding-3-small and ChromaDB vector search to return citation-grounded answers tied to the exact speaker and timestamp. Implemented speaker-diarized transcription via Deepgram ASR and automated extraction of action items — task, owner, deadline, priority — from natural conversational phrasing.",
+    "highlights": [],
+    "tech": [
+      "Python",
+      "FastAPI",
+      "GPT-4o-mini",
+      "Multi-Agent LLM Pipeline",
+      "OpenAI Embeddings",
+      "ChromaDB",
+      "RAG",
+      "Deepgram ASR",
+      "Next.js"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "https://audu-ai-meeting-assistant.vercel.app",
+    "order": 2
+  },
+  {
+    "slug": "satellite-rag",
+    "title": "Multimodal AI for Satellite Imagery Analysis",
+    "category": "ai",
+    "year": "",
+    "role": "",
+    "summary": "Computer vision + LLM platform that segments satellite imagery and answers natural-language questions about affected regions.",
+    "description": "A RAG-based geospatial intelligence platform for disaster response.\n\nDeveloped an AI-powered geospatial intelligence platform integrating computer vision and large language models to analyze multimodal satellite imagery, including large-scale Earth Observation datasets, for disaster response and infrastructure assessment. Built semantic segmentation pipelines using U-Net to extract roads, buildings, flood extents, and critical infrastructure, converting raw visual observations into structured geospatial knowledge.\n\nEngineered a Retrieval-Augmented Generation architecture with vector embeddings and semantic search, enabling users to query satellite imagery in natural language — identifying safe evacuation routes, blocked roads, and affected regions — through an intelligent conversational interface grounded in that structured knowledge.",
+    "highlights": [],
+    "tech": [
+      "Python",
+      "PyTorch",
+      "U-Net",
+      "Computer Vision",
+      "RAG",
+      "Vector Embeddings",
+      "LLMs"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 3
+  },
+  {
+    "slug": "feedback-sentiment",
+    "title": "AI Sentiment Analytics Platform for Student Feedback",
+    "category": "ai",
+    "year": "",
+    "role": "",
+    "summary": "Automated feedback collection and NLP sentiment analytics platform featuring a custom \"UScore\" metric and a token-efficient LLM pipeline.",
+    "description": "An RPA-driven feedback pipeline with a custom \"Understandability Score\".\n\njs, UiPath RPA, Google Forms, Google Sheets, and the OpenAI and Gemini APIs. Automated the end-to-end feedback lifecycle with trigger-based bots that emailed feedback forms, collected responses, and ingested them into a structured database with zero manual intervention.\n\nBuilt an NLP-based sentiment analysis pipeline to classify feedback, surface emotional tone and intent, and extract actionable insights beyond flat statistics. Designed a novel metric — UScore (Understandability Score) — that evaluates a student's conceptual understanding from qualitative feedback text and generates context-aware, instructor-facing recommendations to help identify learning gaps.\n\nEngineered a token-efficient AI pipeline that processes only new or modified feedback via incremental updates, caching, and prompt engineering, reducing API requests, token usage, and operational cost while maintaining real-time analytics dashboards.",
+    "highlights": [],
+    "tech": [
+      "Next.js",
+      "UiPath RPA",
+      "OpenAI API",
+      "Gemini API",
+      "NLP",
+      "Google Sheets API"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 4
+  },
+  {
+    "slug": "drone-slung-load",
+    "title": "Drone Slung-Load Anti-Sway Control",
+    "category": "robotics",
+    "year": "",
+    "role": "",
+    "summary": "A quadrotor flies a cable-suspended payload from A to B and has to arrive with minimal swing. Classical, PPO and neural-MPC controllers are compared in one MuJoCo digital twin.",
+    "description": "Delivery drones that carry a payload on a cable fight pendulum swing on every manoeuvre. This project builds a MuJoCo digital twin: a rigid-body quadrotor with motor lag, a cable modelled as a chain of capsule links that can go slack, and a point-mass payload.\n\nController candidates share one environment and one verification suite. They are classical baselines, a PPO policy and, as a stretch goal, neural MPC. Each is scored on residual swing, time to arrival and robustness to model mismatch, wind and sensor noise.",
+    "highlights": [
+      "MuJoCo digital twin with a multi-link cable model",
+      "Collective-thrust + body-rate (CTBR) action interface",
+      "Classical vs PPO vs neural-MPC comparison",
+      "Phase-gated verification suite with frozen thresholds"
+    ],
+    "tech": [
+      "Python",
+      "MuJoCo",
+      "PPO",
+      "Control theory",
+      "NumPy",
+      "Pytest"
+    ],
+    "image": "drone-slung-load-8ed08da0.png",
+    "github": "",
+    "demo": "",
+    "order": 5
+  },
+  {
+    "slug": "aws-attendance",
+    "title": "AWS-Based Automated Attendance Platform",
+    "category": "software",
+    "year": "",
+    "role": "",
+    "summary": "Event-driven, serverless attendance system built on AWS Rekognition, Lambda, and API Gateway.",
+    "description": "A serverless face-recognition pipeline for real-time classroom attendance.\n\nDesigned and built a cloud-native, event-driven attendance management platform on AWS. Classroom snapshots uploaded to S3 trigger a Lambda function that calls Rekognition to match faces against an indexed student collection, writing verified results to RDS via API Gateway.\n\nImplemented secure REST APIs, automated face recognition and attendance logging, and real-time report generation — eliminating manual attendance processes campus-wide. Debugged edge cases such as lighting variance and false negatives to improve real-time recognition reliability, and tested API endpoints and data flows with Postman to verify request and response integrity across the serverless pipeline.",
+    "highlights": [],
+    "tech": [
+      "AWS Rekognition",
+      "AWS Lambda",
+      "API Gateway",
+      "S3",
+      "RDS",
+      "IAM",
+      "REST APIs",
+      "Postman"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 6
+  },
+  {
+    "slug": "uav-flight-controller",
+    "title": "Custom Flight Controller for Autonomous UAVs",
+    "category": "robotics",
+    "year": "",
+    "role": "",
+    "summary": "Custom UAV flight controller with sensor fusion, PID-based stabilization, and autonomous waypoint navigation.",
+    "description": "IMU/GPS sensor fusion and PID stabilization for autonomous flight.\n\nDesigned and developed a custom UAV flight controller integrating IMU, GPS, and onboard sensors. Implemented sensor fusion, PID-based flight stabilization, attitude estimation, and autonomous waypoint navigation.\n\nDeveloped embedded firmware for telemetry, real-time control, and autonomous flight operations.",
+    "highlights": [],
+    "tech": [
+      "IMU",
+      "GPS",
+      "Sensor Fusion",
+      "PID Control",
+      "Embedded Firmware",
+      "C++"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 7
+  },
+  {
+    "slug": "rl-waypoint-navigation",
+    "title": "Reinforcement Learning Waypoint Navigation",
+    "category": "robotics",
+    "year": "",
+    "role": "",
+    "summary": "Reinforcement learning framework for GPS waypoint navigation, trained in simulation and deployed on a Raspberry Pi robot.",
+    "description": "RL-trained autonomous navigation validated in a digital twin before hardware rollout.\n\nDeveloped a reinforcement learning framework for autonomous GPS waypoint navigation through reward-driven path optimization. Built a digital twin simulation environment to systematically train, test, and validate navigation policies before deployment, catching and debugging edge-case failures before hardware rollout.\n\nDeployed the trained model on a Raspberry Pi-based autonomous robot, confirming adaptive route optimization and that real-world behavior matched simulated test results.",
+    "highlights": [],
+    "tech": [
+      "Reinforcement Learning",
+      "Digital Twin Simulation",
+      "Raspberry Pi",
+      "Python",
+      "ROS"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 8
+  },
+  {
+    "slug": "pipeline-leak-robot",
+    "title": "Patent — Pipeline Gas Leakage Detection Robot",
+    "category": "robotics",
+    "year": "",
+    "role": "",
+    "summary": "GPS-guided autonomous robot for industrial pipeline inspection and gas leak detection — Indian Patent Application No. 202641075066.",
+    "description": "A published patent for an autonomous industrial inspection robot.\n\nDesigned and patented an autonomous robotic system for industrial pipeline inspection and gas leakage detection (Application No. 202641075066).\n\nIntegrated GPS navigation, gas sensors, embedded controllers, and real-time monitoring software for autonomous inspection. Developed intelligent navigation, leak localization, and automated alert mechanisms for industrial safety applications.\n\nGained hands-on experience with the end-to-end patent filing process — pitching the idea and technical merit to evaluators, preparing formal documentation, and collaborating cross-functionally with mentors and teammates.",
+    "highlights": [],
+    "tech": [
+      "GPS Navigation",
+      "Gas Sensors",
+      "Embedded Controllers",
+      "Robotics"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 9
+  },
+  {
+    "slug": "solar-storm-prediction",
+    "title": "Hybrid ML Framework for Solar Storm Prediction",
+    "category": "ai",
+    "year": "",
+    "role": "",
+    "summary": "End-to-end ML pipeline forecasting solar storm events from ISRO's Aditya-L1 magnetometer dataset, certified by the Indian Space Academy.",
+    "description": "Early-warning modeling on ISRO Aditya-L1 magnetometer data.\n\nDesigned and executed an end-to-end applied R&D pipeline for forecasting solar storm events using the ISRO Aditya-L1 Magnetometer Dataset, spanning data curation, modeling, and evaluation. Ran systematic experimentation cycles — anomaly detection, feature engineering, and predictive modeling — on large-scale, noisy time-series data, iterating on model design based on quantitative performance evaluation.\n\nBuilt a rigorous evaluation framework to benchmark model accuracy and reliability, translating findings into an early-warning framework to improve satellite operational safety.",
+    "highlights": [],
+    "tech": [
+      "Anomaly Detection",
+      "Feature Engineering",
+      "Time-Series Modeling",
+      "Python"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 10
+  },
+  {
+    "slug": "xray-binary-classification",
+    "title": "ML Classification of X-ray Binary Systems",
+    "category": "ai",
+    "year": "",
+    "role": "",
+    "summary": "Random Forest classifier distinguishing neutron star and black hole X-ray binaries, evaluated with a full ML metrics suite.",
+    "description": "Random Forest classification of neutron stars vs. black holes.\n\nBuilt an end-to-end machine learning pipeline to classify neutron star versus black hole X-ray binary systems using AstroSat and XPoSat observational datasets, incorporating automated data preprocessing and feature engineering. Developed and optimized a Random Forest classifier using Scikit-learn with hyperparameter tuning and cross-validation, leveraging astrophysical feature extraction for robust scientific classification.\n\nEvaluated model performance using Accuracy, Precision, Recall, F1-score, ROC-AUC, Confusion Matrix, and feature importance analysis, enabling reproducible and scalable ML experimentation.",
+    "highlights": [],
+    "tech": [
+      "Random Forest",
+      "Scikit-learn",
+      "Python",
+      "Hyperparameter Tuning",
+      "Cross-Validation"
+    ],
+    "image": "",
+    "github": "",
+    "demo": "",
+    "order": 11
+  }
+]
