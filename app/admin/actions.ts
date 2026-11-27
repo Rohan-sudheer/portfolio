@@ -6,7 +6,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import {
-  checkPassword, clearFailures, createSession, destroySession, isAdmin, loginLocked, recordFailure,
+  authConfigured, checkPassword, clearFailures, createSession, destroySession, isAdmin, loginLocked, recordFailure,
 } from "@/lib/auth";
 import { deleteProject, getProjects, removeUpload, upsertProject, UPLOAD_DIR, uploadPath } from "@/lib/store";
 import { isCategory, type Project } from "@/lib/types";
@@ -27,6 +27,8 @@ async function clientKey() {
 
 export async function login(_: FormState, form: FormData): Promise<FormState> {
   const key = await clientKey();
+  if (!authConfigured())
+    return { error: "Admin isn't configured on this server: set ADMIN_PASSWORD and ADMIN_SECRET (32+ chars) as environment variables, then redeploy." };
   if (loginLocked(key)) return { error: "Too many attempts. Try again in 10 minutes." };
   const password = String(form.get("password") ?? "");
   if (!checkPassword(password)) {

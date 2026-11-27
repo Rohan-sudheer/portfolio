@@ -42,7 +42,12 @@ export async function destroySession() {
   (await cookies()).delete(COOKIE);
 }
 
+export function authConfigured() {
+  return !!process.env.ADMIN_PASSWORD && (process.env.ADMIN_SECRET ?? "").length >= 32;
+}
+
 export async function isAdmin() {
+  if (!authConfigured()) return false;
   const raw = (await cookies()).get(COOKIE)?.value;
   if (!raw) return false;
   const [who, exp, sig] = raw.split(".");
