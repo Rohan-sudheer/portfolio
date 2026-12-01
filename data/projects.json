@@ -15,7 +15,7 @@
       "Robotic Perception",
       "Autonomous Surface Vehicle"
     ],
-    "image": "twin-hull-bathymetry-asv.webp",
+    "image": "twin-hull-bathymetry-asv-23d035fa.jpg",
     "github": "",
     "demo": "",
     "order": 1
@@ -179,7 +179,7 @@
       "Python",
       "ROS"
     ],
-    "image": "",
+    "image": "rl-waypoint-navigation-7d5ae061.jpg",
     "github": "",
     "demo": "",
     "order": 8
@@ -199,7 +199,7 @@
       "Embedded Controllers",
       "Robotics"
     ],
-    "image": "",
+    "image": "pipeline-leak-robot-c4854ee2.jpg",
     "github": "",
     "demo": "",
     "order": 9

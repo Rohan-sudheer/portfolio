@@ -21,11 +21,11 @@ export const experience = [
       "Collaborated on autonomous robotics builds and competitions, working across sensor integration, embedded firmware, and control systems alongside a student engineering team.",
   },
   {
-    role: "Member",
+    role: "Flight Controller Developer",
     org: "Team Aviators International, VIT Chennai",
     period: "2023 — Present",
     description:
-      "Contributed to UAV design and flight-systems projects, including autonomous flight control and navigation work, as part of the university's aviation engineering team.",
+      "Build custom flight controllers for the team's autonomous UAVs, from sensor integration and IMU-based state estimation to the control loops and firmware that keep the aircraft stable in flight.",
   },
 ];
 
